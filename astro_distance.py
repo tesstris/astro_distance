@@ -299,13 +299,14 @@ def plotDistance(planet1, planet2, start_date, end_date, dt, km):
     plt.plot(time, distance)
     plt.grid(True)
     plt.xlabel("Time ("+start_date+" to "+end_date+", in days)")
-    plt.ylabel("Distance between" + planet1 + " and " + planet2 +unit)
+    plt.ylabel("Distance between " + planet1 + " and " + planet2 +unit)
     plt.show()
     print("Average distance:", sum(distance)/len(distance), unit)
         
 try:
-    sim2d(["Mercury", "Venus","Earth", "Mars", "Jupiter", "Saturn", "Neptune", "Uranus", "Pluto"], "19/6/2025", "19/6/3000", 180)
-    # plotDistance("Earth", "Pluto", "21/6/2025", "21/6/2525", 180, False)
+    #sim2d(["Mercury", "Venus","Earth", "Mars", "Jupiter", "Saturn", "Neptune", "Uranus", "Pluto"], "19/6/2025", "19/6/3000", 180)
+    plotDistance("Earth", "Mars", "5/7/2000", "9/1/2002", 1, True)
+    sim3d(["Earth", "Mars"], "5/7/2000", "9/1/2002", 1)
 
 except KeyboardInterrupt:
     print("\nExiting.")
