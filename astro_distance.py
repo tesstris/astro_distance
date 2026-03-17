@@ -2,6 +2,7 @@
 # according to https://ssd.jpl.nasa.gov/planets/approx_pos.html
 # 6/18/25 by Teresa Begley
 
+
 # import sys
 import math
 import matplotlib.pyplot as plt # type: ignore
@@ -64,7 +65,6 @@ def getJDN(date):
     e = (year +4900+a)//100
 
     T_eph = b//4+ c//12 -3*e//4+day-32075
-    # print("JDN: ", T_eph)
 
     T = (T_eph - 2451545.0)/36525
     return T
